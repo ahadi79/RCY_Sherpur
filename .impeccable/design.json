@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-16T17:09:10+06:00",
+  "title": "Design System: Sherpur Red Crescent Youth",
+  "extensions": {
+    "typographyMeta": {
+      "display": {
+        "displayName": "Field Archive Display",
+        "purpose": "Responsive hero headings in the bilingual editorial layout."
+      },
+      "body": {
+        "displayName": "Bengali-capable Sans",
+        "purpose": "Shared English and Bangla reading text and interface labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "archive-image-reveal",
+        "value": "transform 480ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Subtle image-scale response when an archive photograph is hovered."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition-duration: 0.01ms",
+        "purpose": "Suppress transition motion when the visitor requests reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1500px"
+      },
+      {
+        "name": "tablet",
+        "value": "1000px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "narrow",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Archive photo frame",
+      "kind": "custom",
+      "description": "Asymmetric documentary contact-sheet cell with a dark caption band and red index tile.",
+      "html": "<figure class=\"frame frame-lead\"><img src=\"\" alt=\"\"><figcaption><span class=\"frame-index\">A</span><span>Archive caption</span></figcaption></figure>",
+      "css": ".frame { position: relative; min-width: 0; margin: 0; overflow: hidden; background: #073927; } .frame img { width: 100%; height: 100%; object-fit: cover; } .frame figcaption { position: absolute; right: 0; bottom: 0; left: 0; display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 8px 11px; background: rgba(7, 57, 39, 0.94); color: #fff; font-size: 11px; font-weight: 650; } .frame-index { display: inline-grid; width: 22px; height: 22px; flex: 0 0 22px; place-items: center; background: #d71932; font-size: 10px; }"
+    },
+    {
+      "name": "Language toggle",
+      "kind": "button",
+      "refersTo": "language-toggle",
+      "description": "Switches the visible interface between English and Bangla.",
+      "html": "<button class=\"language-toggle\" type=\"button\">বাংলা</button>",
+      "css": ".language-toggle { min-width: 74px; padding: 9px 14px; border: 1px solid #0a5036; background: transparent; color: #073927; font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; } .language-toggle:hover { background: #0a5036; color: #fff; }"
+    },
+    {
+      "name": "Archive stamp",
+      "kind": "chip",
+      "refersTo": "archive-stamp",
+      "description": "Marks an image as part of the supplied photo record without asserting a date.",
+      "html": "<span class=\"archive-stamp\">D / PHOTO RECORD</span>",
+      "css": ".archive-stamp { position: absolute; top: 12px; left: 12px; padding: 5px 8px; background: #fff; color: #073927; font-size: 9px; font-weight: 800; letter-spacing: 0.08em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Archive",
+    "overview": "Present a local volunteer team's story through an indexed record of people and work. Documentary photographs lead; clear captions and restrained archive marks provide context without inventing dates or impact metrics. Pair Red Crescent red with Bangladesh green on a paper-colored canvas, using a Bengali-capable sans-serif for English and Bangla.",
+    "keyCharacteristics": [
+      "documentary",
+      "bilingual",
+      "indexed",
+      "restrained"
+    ],
+    "rules": [
+      {
+        "name": "The Verified Record Rule",
+        "body": "Do not publish leadership, dates, impact metrics, contact details, or photo permissions until confirmed."
+      },
+      {
+        "name": "The Archive Frame Rule",
+        "body": "Keep archive imagery square-edged, captioned, and visibly indexed rather than dressing it as generic rounded cards."
+      }
+    ],
+    "dos": [
+      "Do use the documented red, green, paper, and neutral tokens.",
+      "Do preserve bilingual labels, descriptive image alternatives, visible keyboard focus, and reduced-motion behavior."
+    ],
+    "donts": [
+      "Don't invent organizational facts or image permissions.",
+      "Don't let photographs or grids force horizontal scrolling at narrow widths."
+    ]
+  }
+}
