@@ -1,1 +1,13 @@
-{"title":"যুব নির্বাহী কমিটি","slug":"team/committee","language":"bn","eyebrow":"আমাদের দল","intro":"প্রকাশিত কমিটির পাতায় নেতৃত্ব ও বিভাগের পদ রয়েছে। বর্তমান দায়িত্বপ্রাপ্তদের তথ্য যাচাই হয়নি।","body":"TinaCMS-এর Committee role assignments ও Departments বিভাগ ব্যবহার করুন। অনুমোদন না হওয়া পর্যন্ত বর্তমান কমিটির তালিকা প্রকাশ করবেন না।","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "উপজেলা যুব নির্বাহী কমিটি",
+  "slug": "team/committee",
+  "language": "bn",
+  "eyebrow": "আমাদের দল",
+  "intro": "শেরপুর উপজেলা যুব নির্বাহী কমিটির প্রকাশিত পদ ও বিভাগসমূহ।",
+  "body": "",
+  "sections": [],
+  "reviewStatus": "Published",
+  "approved": true,
+  "records": [],
+  "links": []
+}

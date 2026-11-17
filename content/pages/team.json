@@ -1,1 +1,29 @@
-{"title":"Our team","slug":"team","language":"en","eyebrow":"OUR TEAM","intro":"The team section separates the current committee, historical leadership record, senior volunteers, and consent-gated profiles.","body":"Keep current appointments separate from historical service. Publish individual profiles only after verification and consent.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "Our Team",
+  "slug": "team",
+  "language": "en",
+  "eyebrow": "SHERPUR UPAZILA RCY",
+  "intro": "Meet the people and explore the team records published by Sherpur Upazila RCY.",
+  "body": "",
+  "sections": [],
+  "reviewStatus": "Published",
+  "approved": true,
+  "links": [
+    {
+      "label": "Youth Executive Committee",
+      "href": "/team/committee"
+    },
+    {
+      "label": "Youth Leaders’ Honour Board",
+      "href": "/team/leadership-history"
+    },
+    {
+      "label": "Senior RCYs",
+      "href": "/team/senior-rcys"
+    },
+    {
+      "label": "Volunteer profiles",
+      "href": "/team/profiles"
+    }
+  ]
+}

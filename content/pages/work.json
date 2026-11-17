@@ -1,1 +1,21 @@
-{"title":"Our work","slug":"work","language":"en","eyebrow":"OUR WORK","intro":"Browse project records and photographs after dates, descriptions, and publication permissions have been reviewed.","body":"The published archive includes Eid-related activity from 2018, 2019, 2021, 2022, 2023, and 2025. Individual activity records are managed in TinaCMS under Activities & Projects.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "Our work",
+  "slug": "work",
+  "language": "en",
+  "eyebrow": "OUR WORK",
+  "intro": "Explore Eid projects and volunteer activities published by Sherpur Upazila RCY.",
+  "body": "",
+  "sections": [],
+  "reviewStatus": "Published",
+  "approved": true,
+  "links": [
+    {
+      "label": "Eid projects",
+      "href": "/work/eid-projects"
+    },
+    {
+      "label": "Photo gallery",
+      "href": "/gallery"
+    }
+  ]
+}

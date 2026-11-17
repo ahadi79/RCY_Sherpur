@@ -1,1 +1,53 @@
-{"title":"Eid project archive","slug":"work/eid-projects","language":"en","eyebrow":"PROJECT ARCHIVE","intro":"The published site lists Eid-related activity across six years. The source labels and individual records are available in Activities & Projects.","body":"Confirm dates, event details, external links, image captions, and permissions before publishing each activity record.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "Eid projects",
+  "slug": "work/eid-projects",
+  "language": "en",
+  "eyebrow": "SHERPUR RED CRESCENT YOUTH",
+  "intro": "ঈদ প্রজেক্ট সমূহ",
+  "sections": [
+    {
+      "body": "শেরপুর যুব রেড ক্রিসেন্ট, বগুড়া"
+    },
+    {
+      "body": "ঈদ উপহার প্রজেক্ট ২০২৫"
+    },
+    {
+      "body": "স্বেচ্ছাসেবকদের ইফতার মাহফিল ২০২৫"
+    },
+    {
+      "body": "ঈদ উপহার প্যাকেজিং কার্যক্রম"
+    },
+    {
+      "body": "ঈদ উপহার প্রজেক্ট ২০২৩"
+    },
+    {
+      "body": "প্রজেক্টের ভিডিওচিত্র"
+    },
+    {
+      "body": "ঈদ উপহার প্যাকেজিং কার্যক্রম"
+    },
+    {
+      "body": "স্বেচ্ছাসেবকদের ইফতার মাহফিল ২০২৩"
+    },
+    {
+      "body": "ঈদ উপহার প্রজেক্ট ২০২২"
+    },
+    {
+      "body": "ঈদ উপহার প্যাকেজিং কার্যক্রম"
+    },
+    {
+      "body": "বেনিফিশিয়ারি জরিপ কার্যক্রম"
+    },
+    {
+      "body": "ইফতার বিতরণ কার্যক্রম ২০২১"
+    },
+    {
+      "body": "ঈদ উপহার বিতরণ ২০১৯"
+    },
+    {
+      "body": "ঈদ উপহার বিতরণ ২০১ ৮"
+    }
+  ],
+  "reviewStatus": "Published",
+  "approved": true
+}

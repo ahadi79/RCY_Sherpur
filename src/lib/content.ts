@@ -68,7 +68,7 @@ export async function getHomeContent(language: "en" | "bn"): Promise<HomeContent
 }
 
 async function getApprovedCollection(connection:string,fields:string):Promise<Array<Record<string,unknown>>>{
-  const query=`query ApprovedRecords { ${connection}(first: 100) { edges { node { ${fields} } } } }`;
+  const query=`query ApprovedRecords { ${connection}(first: 250) { edges { node { ${fields} } } } }`;
   const data=await fetchTina<Record<string,{edges?:Array<{node?:Record<string,unknown>}>}>>(query);
   const result=data?.[connection];
   if(result){const rows=(result.edges||[]).map(edge=>edge.node).filter((node):node is Record<string,unknown>=>Boolean(node));return rows.filter(node=>node.approved===true&&node.reviewStatus==="Published");}
@@ -93,4 +93,8 @@ export async function getPublishedRoles(){return getApprovedCollection("roleAssi
 export async function getPublishedLeadershipEntries(){return(await getApprovedCollection("leadershipEntryConnection","slug sortOrder displayName roleTitle termStart termEnd currentTerm summary biography portrait nameApproved biographyConsent portraitConsent approved reviewStatus")).filter(row=>row.nameApproved===true||process.env.NODE_ENV==="development").sort((a,b)=>Number(a.sortOrder||0)-Number(b.sortOrder||0));}
 export async function getPublishedLeadershipEntry(slug:string){const row=(await getPublishedLeadershipEntries()).find(entry=>entry.slug===slug);if(!row)return undefined;return{slug:String(row.slug),displayName:String(row.displayName||""),roleTitle:String(row.roleTitle||""),termStart:String(row.termStart||""),termEnd:String(row.termEnd||""),currentTerm:row.currentTerm===true,summary:row.biographyConsent===true?String(row.summary||""):"",biography:row.biographyConsent===true?String(row.biography||""):"",portrait:row.portraitConsent===true?String(row.portrait||""):""};}
 export async function getPublishedPerson(slug:string){const rows=await getApprovedCollection("personConnection","slug displayName role status termStart termEnd biography portrait biographyConsent portraitConsent approved reviewStatus");const person=rows.find(row=>row.slug===slug&&row.biographyConsent===true);if(!person)return undefined;return{displayName:String(person.displayName||""),role:String(person.role||""),biography:String(person.biography||""),portrait:person.portraitConsent===true?String(person.portrait||""):""};}
+export async function getPublishedPeople(){
+  const rows=await getApprovedCollection("personConnection","slug displayName role status termStart termEnd biography portrait biographyConsent portraitConsent approved reviewStatus");
+  return rows.flatMap(row=>row.slug&&row.biographyConsent===true?[{slug:String(row.slug),displayName:String(row.displayName||""),role:String(row.role||""),biography:String(row.biography||""),portrait:row.portraitConsent===true?String(row.portrait||""):""}]:[]).sort((a,b)=>a.displayName.localeCompare(b.displayName));
+}
 export async function getVerifiedExternalLinks(){const rows=await getApprovedCollection("externalLinkConnection","label url destinationType lastChecked approved reviewStatus");return rows.flatMap(row=>{const url=String(row.url||"");return /^(https:\/\/|mailto:|tel:)/i.test(url)?[{label:String(row.label||"Contact"),href:url,detail:row.lastChecked?`Verified ${String(row.lastChecked).slice(0,10)}`:"Verified public contact channel"}]:[];});}

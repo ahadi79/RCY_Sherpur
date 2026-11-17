@@ -1,1 +1,10 @@
-{"title":"Senior RCYs","slug":"team/senior-rcys","language":"en","eyebrow":"OUR TEAM","intro":"The published page contains only a heading. The validation workbook proposes a governance-based description that requires approval.","body":"Do not add names or portraits without individual consent.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "Senior RCYs",
+  "slug": "team/senior-rcys",
+  "language": "en",
+  "eyebrow": "SHERPUR RED CRESCENT YOUTH",
+  "intro": "Senior RCYs",
+  "sections": [],
+  "reviewStatus": "Published",
+  "approved": true
+}

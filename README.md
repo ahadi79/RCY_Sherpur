@@ -1,6 +1,6 @@
 # Sherpur Red Crescent Youth
 
-A bilingual English/Bangla field archive built with Next.js, TypeScript, and TinaCMS. The site keeps supplied documentary photos and archive descriptions editable while avoiding unsupported current roster, dates, impact claims, contact details, or governance statements.
+A bilingual English and Bangla website for Sherpur Upazila RCY, built with Next.js, TypeScript, and TinaCMS.
 
 ## Run locally
 
@@ -11,61 +11,32 @@ npm ci
 npm run dev
 ```
 
-Open `http://localhost:3000`. Checked-in English and Bangla homepage content provides a fallback when Tina Cloud credentials are not configured.
+Open `http://localhost:3000`. Run `npm run tina:dev` to open the local Tina editor.
 
-For Tina's local visual editor, run:
+## TinaCMS editing
 
-```bash
-npm run tina:dev
-```
+Tina collections manage homepage content, pages, the Youth Leaders' Honour Board, activities, gallery images, people, roles, departments, notices, governance documents, settings, and contact links. Page records support copy, uploaded photos, alt text, captions, photo grids, and links. New media is stored in `public/uploads/`.
 
-Create a production build with `npm run build`. When `NEXT_PUBLIC_TINA_CLIENT_ID` and `TINA_TOKEN` are set, this generates the Tina admin app before building the Next.js site. Without those credentials, it skips admin generation and builds the public site using checked-in content.
+For hosted Tina Cloud editing, configure `NEXT_PUBLIC_TINA_CLIENT_ID` and the server-only `TINA_TOKEN` in Vercel, then connect Tina Cloud to this GitHub repository. The CMS admin is generated during the production build when both credentials are available and is served at `/admin/index.html`. Without Tina Cloud credentials, the public site still builds from checked-in content.
 
-## TinaCMS
+The migrated archive includes 162 original image files, source page copy and project records, 21 volunteer profiles, contact links, and four Youth Leaders' Honour Board entries. Existing migrated profiles and gallery records are marked published and appear on the site.
 
-The Tina schema includes collections for homepage content, reusable pages, the Youth Leaders’ Honour Board, activities/projects, gallery items, people, role assignments, departments, notices, governance documents, site settings, and verified external links. Page records support uploaded hero and section photos, alternative text, captions, editorial record lists, photo grids, page links, and SEO text. Uploaded media is stored under `public/uploads/`. Set `NEXT_PUBLIC_TINA_CLIENT_ID` and `TINA_TOKEN` from a Tina Cloud project for hosted editing. Public page records require `approved: true` and `reviewStatus: Published`. Gallery records also require photo permission; leadership entries require name/term verification, biographies require consent, and portraits require separate portrait permission. The team still needs to configure Tina Cloud account permissions and GitHub branch protection to match its approval authority. Do not store private consent evidence in public content records.
+To add a profile, create a record under **People & Roles** with a unique profile route ID, display name, role, biography, and portrait. It appears in the profile directory and gets its own `/team/profiles/<id>` page. To add a board entry, create a **Youth Leaders' Honour Board** record with a unique URL slug and board order. Homepage copy and photos are edited under **Homepage**; archive images are added under **Gallery items**. For new records, set **Approved for public release** and **Published**. Gallery records also need **Photo permission confirmed**. Leadership names need **Name and leadership term verified**; biographies and portraits use their separate consent fields.
 
-In local development, pages read the checked-in Tina content files directly so edits appear in the preview without cloud credentials. Production reads approved records from Tina Cloud when configured and falls back to approved Git-backed content files. Drafts are previewed locally but filtered out of production. Generated editor types and admin assets are created by the Tina CLI when credentials are available. After a credentialed deployment, open `/admin/index.html` to use the hosted editor; Tina Cloud credentials are required for cloud-backed editing.
+## Pages
 
-### Editing pages and leadership
+- `/` and `/bn` - bilingual homepages
+- `/about` - organization and history
+- `/work` and `/work/eid-projects` - activities and Eid projects
+- `/gallery` - photo archive
+- `/team`, `/team/committee`, `/team/leadership-history`, `/team/senior-rcys`, `/team/profiles` - team pages and profiles
+- `/resources/notices` and `/resources/governance` - notices and rules
+- `/contact` - public contact channels
 
-1. In Tina, open **Pages** to edit the seeded bilingual page copy or create a page record. Keep its `slug` aligned with the route (for example `about` or `resources/notices`); a new slug becomes available as a page route after it is approved and Published.
-2. Add a hero image or repeatable page sections. Each section supports text, an uploaded image, alt text, and a caption. Use **Page photo grid** for image-led grids.
-3. Open **Youth Leaders’ Honour Board** to revise the four migrated source entries or add a leader. Set a unique profile slug and board order. The board and `/team/leadership/<slug>` detail route update from approved records.
-4. A leadership name/term needs `Name and leadership term verified`, `Approved for public release`, and `Published` status. Biography and portrait render only after their separate consent fields are checked. The source entries start as `In Review` and unapproved.
-5. Open **Gallery items** to add photos. They appear in the public gallery only after approval, Published status, and `Photo permission confirmed` are all set.
+Legacy HTML URLs redirect to their redesigned pages. Next.js generates the sitemap and robots file.
 
-The local Tina editor writes content to these repository files and the development site previews drafts. Tina Cloud writes content changes to its connected Git branch. Configure that branch and GitHub/Vercel deployment flow so a reviewer approves the change before it reaches the production branch.
+## GitHub and Vercel
 
-## Page architecture
+Import the repository into Vercel as a Next.js project with this repository root as the project root. Use Node.js 22.x or 24.x. Vercel runs `npm run build`, which builds the Tina admin when credentials are set and then builds the Next.js site. The canonical production origin defaults to `https://rcysherpur.orgs.bd`; preview deployments use their Vercel deployment URL. Set `NEXT_PUBLIC_SITE_URL` to override the canonical origin.
 
-- `/about` — organization overview and history notes
-- `/work` and `/work/eid-projects` — activity and project archive
-- `/gallery` — four supplied design photos shown as draft selections; the full 115-image source archive remains held for identification, captions, and permission review
-- `/team`, `/team/committee`, `/team/leadership-history`, `/team/senior-rcys`, `/team/profiles` — team landing page, role structure, historical leaders, senior volunteer notes, and 21 consent-gated legacy profile records
-- `/resources/notices` and `/resources/governance` — approved notices and public governance documents
-- `/contact` — verified contact channels
-- Matching pages are available under `/bn/`.
-
-Legacy published HTML paths redirect to the corresponding new pages. `sitemap.xml` and `robots.txt` are generated by Next.js.
-
-The content migration preserves the source Eid Project labels from 2018, 2019, 2021, 2022, 2023, and 2025; the published committee's department names; the Youth Leaders Honour Board sequence as a historical source record; the Youth Order P3 reference (without its missing attachment); and the old footer contact channels marked for confirmation. It omits unverified impact figures and profile biographies. Individual profile URLs redirect to consent-gated stubs; approved Tina person records render only after biography consent, publication approval, and Published status. A portrait additionally requires portrait permission.
-
-## GitHub and Vercel handoff
-
-1. Import the repository into the organization's Vercel team and set the Root Directory to the folder containing this `package.json`.
-2. Select Node.js 22.x or 24.x. Vercel uses `npm run build`; it builds the Tina admin app when Tina Cloud credentials are set, then builds the Next.js site.
-3. Configure `NEXT_PUBLIC_TINA_CLIENT_ID` and the server-only `TINA_TOKEN` in Vercel, then connect the same Tina Cloud project to this GitHub repository. The public site can fall back to checked-in approved content if Tina Cloud is not configured, but hosted CMS editing requires these values.
-4. Set `NEXT_PUBLIC_SITE_URL` to the canonical production URL. If it is unset, the site uses Vercel's deployment URL. Leave `GITHUB_BRANCH` unset to use Vercel's current deployment branch, or set it to intentionally pin Tina reads and edits to one branch.
-5. Keep production deployments tied to reviewed changes on the configured production branch; Vercel preview deployments remain enabled for other branches and pull requests.
-6. Add the approved custom domain after domain control and site content are reviewed.
-
-This project is now in a Git repository, but this change has not been pushed or deployed, and no Vercel or Tina Cloud credentials were provided. The full archive migration and page publication still depend on verified content, approved documents, the current roster, consent, official contact details, and Tina Cloud configuration.
-
-## Before launch
-
-- Confirm current organizational designation, public contact channels, and any history statements.
-- Review photo permissions, captions, and alt text with the team.
-- Approve Bangla and English copy and authorized identity assets.
-- Add current committee, rules, notices, and project history only from approved sources.
-- Configure and test Tina Cloud account permissions and repository integration.
+Tina uses Vercel's current deployment branch by default. Set `GITHUB_BRANCH` only when intentionally pinning Tina to a specific branch. Configure Tina Cloud with the same repository and production branch, add the deployed site origin to Tina Cloud's Site URLs, and keep `TINA_TOKEN` private.

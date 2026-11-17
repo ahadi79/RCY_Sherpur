@@ -1,11 +1,11 @@
 ---
-title: "Eid gift distribution 2019"
-slug: "eid-gift-distribution-2019"
+title: "Eid Gift Distribution 2019"
+slug: "eid-distribution-2019"
 year: "2019"
 category: "Eid project"
-summary: "Source title: ঈদ উপহার বিতরণ ২০১৯. No event date or beneficiary totals are asserted."
-reviewStatus: "In Review"
-approved: false
+summary: "ঈদ উপহার বিতরণ ২০১৯ · 2019"
+reviewStatus: "Published"
+approved: true
 ---
 
-Migration record from the published website.
+ঈদ উপহার বিতরণ ২০১৯ · 2019

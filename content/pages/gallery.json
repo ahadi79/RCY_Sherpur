@@ -1,1 +1,305 @@
-{"title":"Photo archive","slug":"gallery","language":"en","eyebrow":"PHOTO ARCHIVE","intro":"The content audit identifies 115 unique published JPG assets. The full archive needs image identification, captions, alt text, and consent review.","body":"Add a Gallery item in TinaCMS for each selected photo. An item appears publicly only after it is marked Published, approved, and its photo permission is confirmed.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "Photo Gallery",
+  "slug": "gallery",
+  "language": "en",
+  "eyebrow": "PHOTO GALLERY",
+  "intro": "Photographs from the Sherpur Red Crescent Youth published website archive.",
+  "photos": [
+    {
+      "image": "/assets/source-archive/19b4aea2de-13f00a7bdaa1e062f083d32489a9683e.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Sherpur Upazila RCY archive photograph",
+      "index": "1"
+    },
+    {
+      "image": "/assets/source-archive/5516da7ce1-00b38e960e57f053037dfc3334717cb8.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "2"
+    },
+    {
+      "image": "/assets/source-archive/f172534295-e87c36274f60e8753de57a3837ca47ad.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "3"
+    },
+    {
+      "image": "/assets/source-archive/cb06814c3e-e389c369205bc63de97aecb9d7cffd1d.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "4"
+    },
+    {
+      "image": "/assets/source-archive/2ae6c09200-a6d24ef9619e88b2d28ae10ec6fd018d.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "5"
+    },
+    {
+      "image": "/assets/source-archive/9ad99c64a4-d1fd431c84fc223cadf7403973871288.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "6"
+    },
+    {
+      "image": "/assets/source-archive/a5d7205538-1cb3f3f6b2599613bf20272334b4178c.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "7"
+    },
+    {
+      "image": "/assets/source-archive/729a5027a5-e998de9e5ec1ed7be599a86f3fa17339.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "8"
+    },
+    {
+      "image": "/assets/source-archive/841b6167e2-d5a9a3dbb467c53650ca434e1d856a0f.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "9"
+    },
+    {
+      "image": "/assets/source-archive/0d537ff47b-e969649fb2c6862b76ac8daefbfdca88.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "10"
+    },
+    {
+      "image": "/assets/source-archive/e38173178f-4f8e83ba1b43d28884183b1bbd5bb711.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "11"
+    },
+    {
+      "image": "/assets/source-archive/0841d39d66-49fc1274ac3d829d117d49ab3fe705a2.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "12"
+    },
+    {
+      "image": "/assets/source-archive/61b19042e4-272f01a51577c20da52fe88c21e72911.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "13"
+    },
+    {
+      "image": "/assets/source-archive/de37efeb45-dacdde6badf2905fc1fb12abbd83843d.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "14"
+    },
+    {
+      "image": "/assets/source-archive/8e1dbcbf3e-aec95ec5f533407a11e798fcce638e45.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "15"
+    },
+    {
+      "image": "/assets/source-archive/1591f90805-c9a9f01959908efb85ca4722a1c3a5fd.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "16"
+    },
+    {
+      "image": "/assets/source-archive/da8a84c3f5-ec9d3757a6afde26e790bb82e29b6917.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "17"
+    },
+    {
+      "image": "/assets/source-archive/7489a8431f-a2833fb40a97e8dfa1b02808ec5c5c89.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "18"
+    },
+    {
+      "image": "/assets/source-archive/da23d86d75-2ae243f244532f920d5b552ca6756d55.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "19"
+    },
+    {
+      "image": "/assets/source-archive/ef4bba055c-e1061a5fc25bdfd603b5e9255aedaa6b.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "20"
+    },
+    {
+      "image": "/assets/source-archive/3f8c302f86-195cae080919691718430b884b7c361d.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "21"
+    },
+    {
+      "image": "/assets/source-archive/f4ef7ad1b9-35b427efc6991855cfa6de3bbdd706db.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "22"
+    },
+    {
+      "image": "/assets/source-archive/2e4a55860c-7eacac0313cc1b0af51a965c339618b6.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "23"
+    },
+    {
+      "image": "/assets/source-archive/55ec2daa10-202928320cf47a5914e409e4bc4b6bfd.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "24"
+    },
+    {
+      "image": "/assets/source-archive/8b972c265e-1593a355a8cbe58ce445b860362f24b2.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "25"
+    },
+    {
+      "image": "/assets/source-archive/ebe5f52bb8-4275a19d3e27673c6f9919c9979c562c.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "26"
+    },
+    {
+      "image": "/assets/source-archive/c93cb57c0a-0ce47529ab0194266a0a8bcc8c392117.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "27"
+    },
+    {
+      "image": "/assets/source-archive/e213e39ce4-34c047498411d2b2495ed662efcd6efa.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "28"
+    },
+    {
+      "image": "/assets/source-archive/193b558925-13840dfad33dc51bc49803a4b1624062.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "29"
+    },
+    {
+      "image": "/assets/source-archive/29c068260d-81b07d300fa8b3ff1400960ebeb944c0.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "30"
+    },
+    {
+      "image": "/assets/source-archive/6225c2978a-5aaa17c965f033d2568aa3a935f4da2e.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "31"
+    },
+    {
+      "image": "/assets/source-archive/440b1dedc3-270e95b4d07db26a2accd1d2171bab1c.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "32"
+    },
+    {
+      "image": "/assets/source-archive/18b96ac36b-79061f6ab8ad648c2a5cc63363c91a31.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "33"
+    },
+    {
+      "image": "/assets/source-archive/ae2e73e3e5-b2095f1320814912b51c0ebdeae5fcd4.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "34"
+    },
+    {
+      "image": "/assets/source-archive/44d73bdad0-4826980a76127e3637ffa35aff484a80.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "35"
+    },
+    {
+      "image": "/assets/source-archive/1b3250ba7b-d8d621e0df777812d54afa30f8be70ef.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "36"
+    },
+    {
+      "image": "/assets/source-archive/c9e4328be9-f85e423ce8384a19c3c4de32d79a98ff.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "37"
+    },
+    {
+      "image": "/assets/source-archive/a627481dcc-1cd97b0d56499ffc6ea43300a7036a21.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "38"
+    },
+    {
+      "image": "/assets/source-archive/4912fac40e-314ba5f6ad5643861ec6b9082b461dd6.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "39"
+    },
+    {
+      "image": "/assets/source-archive/81fae90ebc-929dad65b0e829808f39c2e61a040891.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "40"
+    },
+    {
+      "image": "/assets/source-archive/24fdc3792a-4fd037329b68d31829eee7191fe58060.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "41"
+    },
+    {
+      "image": "/assets/source-archive/b721e3cbb4-083a99e9c90694602e2457e20c154808.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "42"
+    },
+    {
+      "image": "/assets/source-archive/9645a192b2-74c5ae8d6c336570486fb191050dba8e.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "43"
+    },
+    {
+      "image": "/assets/source-archive/5fdba37365-87452766673a502c44690ecd5f77c127.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "44"
+    },
+    {
+      "image": "/assets/source-archive/3be1a03b99-ec331e86dfe08a1ef374b0e61209c8d9.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "45"
+    },
+    {
+      "image": "/assets/source-archive/7b078449af-91377cd0dbec8ce98aba3812340d1f4b.jpg",
+      "alt": "Photograph from the Sherpur Red Crescent Youth published archive.",
+      "caption": "Photo Gallery · Sherpur Upazila RCY archive",
+      "index": "46"
+    },
+    {
+      "image": "/assets/source-archive/59b614b7a8-e45ac4f96404beb46c786247c51b220f.jpg",
+      "alt": "Facebook",
+      "caption": "Sherpur Upazila RCY archive photograph",
+      "index": "47"
+    },
+    {
+      "image": "/assets/source-archive/47e7abc7dd-46df2aa189918bdf3d92171d94ab780c.jpg",
+      "alt": "Email",
+      "caption": "Sherpur Upazila RCY archive photograph",
+      "index": "48"
+    },
+    {
+      "image": "/assets/source-archive/bdf7d0cc07-3d8a4d01084f7a28f7900b62bb7608e8.jpg",
+      "alt": "Phone number",
+      "caption": "Sherpur Upazila RCY archive photograph",
+      "index": "49"
+    }
+  ],
+  "reviewStatus": "Published",
+  "approved": true
+}

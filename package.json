@@ -10,10 +10,12 @@
     "build": "node scripts/build.mjs",
     "start": "next start",
     "lint": "eslint .",
-    "tina:dev": "tinacms dev -c \"next dev\""
+    "tina:dev": "tinacms dev -c \"next dev\"",
+    "tina:build": "node scripts/build.mjs"
   },
   "dependencies": {
     "@tinacms/cli": "^4.0.5",
+    "@vercel/analytics": "^2.0.1",
     "next": "^15.5.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
