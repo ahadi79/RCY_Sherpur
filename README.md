@@ -37,6 +37,6 @@ Legacy HTML URLs redirect to their redesigned pages. Next.js generates the sitem
 
 ## GitHub and Vercel
 
-Import the repository into Vercel as a Next.js project with this repository root as the project root. Use Node.js 22.x or 24.x. Vercel runs `npm run build`, which builds the Tina admin when credentials are set and then builds the Next.js site. Set `NEXT_PUBLIC_SITE_URL` to the canonical production origin; if unset, Vercel's deployment URL is used.
+Import the repository into Vercel as a Next.js project with this repository root as the project root. Use Node.js 22.x or 24.x. Vercel runs `npm run build`, which builds the Tina admin when credentials are set and then builds the Next.js site. The canonical production origin defaults to `https://rcysherpur.orgs.bd`; preview deployments use their Vercel deployment URL. Set `NEXT_PUBLIC_SITE_URL` to override the canonical origin.
 
 Tina uses Vercel's current deployment branch by default. Set `GITHUB_BRANCH` only when intentionally pinning Tina to a specific branch. Configure Tina Cloud with the same repository and production branch, add the deployed site origin to Tina Cloud's Site URLs, and keep `TINA_TOKEN` private.
