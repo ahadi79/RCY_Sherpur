@@ -1,0 +1,21 @@
+{
+  "language": "en",
+  "eyebrow": "Sherpur · Bogura · Bangladesh",
+  "title": "Humanity begins\nwith showing up.",
+  "summary": "A local youth volunteer team under Bangladesh Red Crescent Society, Bogura Branch. A record of people, preparation, and service in Sherpur.",
+  "archiveTitle": "A record made by showing up.",
+  "archiveIntro": "A first look at the people, preparation, and shared work documented in the supplied archive.",
+  "aboutTitle": "Young people, connected by service.",
+  "aboutText": "Sherpur Red Crescent Youth is an Upazila-level youth volunteer team under Bangladesh Red Crescent Society, Bogura Branch. This site brings together the team's identity and photographs from its published archive.",
+  "aboutImage": "/assets/volunteer-circle.jpg",
+  "aboutImageAlt": "Young volunteers gathered in a circle during a group activity.",
+  "aboutImageCaption": "A volunteer team, seen together.",
+  "contactTitle": "Keep the record current.",
+  "contactText": "Official contact details and current volunteer information were not confirmed in the supplied materials. Add them here after review by the team.",
+  "photos": [
+    { "index": "A", "title": "A team in the field", "detail": "A volunteer team, seen together.", "image": "/assets/volunteer-circle.jpg", "alt": "Young volunteers gathered in a circle during a group activity.", "kind": "lead" },
+    { "index": "B", "title": "Preparing for Eid", "detail": "An Eid project documented in the source archive.", "image": "/assets/eid-preparation.jpg", "alt": "Volunteers working together around a table to prepare Eid packages.", "kind": "standard" },
+    { "index": "C", "title": "Learning side by side", "detail": "Volunteer learning, pictured in the supplied archive.", "image": "/assets/first-aid-session.jpg", "alt": "A Red Crescent volunteer taking part in a learning session.", "kind": "offset" },
+    { "index": "D", "title": "Volunteers, together", "detail": "A team gathering from the source-site archive.", "image": "/assets/team-gathering.jpg", "alt": "A group of Red Crescent Youth volunteers gathered together.", "kind": "wide" }
+  ]
+}
