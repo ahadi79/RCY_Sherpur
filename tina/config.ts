@@ -66,7 +66,7 @@ export default defineConfig({
             { type: "string", name: "slug", label: "Optional record key" },
             { type: "string", name: "label", label: "Record title", required: true },
             { type: "string", name: "detail", label: "Record text", ui: { component: "textarea" } },
-            { type: "string", name: "status", label: "Visible status label" },
+            { type: "string", name: "status", label: "Internal note (not shown publicly)" },
             { type: "string", name: "href", label: "Optional link URL" }
           ] },
           { type: "object", name: "photos", label: "Page photo grid", list: true, fields: [
@@ -79,7 +79,7 @@ export default defineConfig({
             { type: "string", name: "label", label: "Link label", required: true },
             { type: "string", name: "href", label: "Link path or URL", description: "Start internal paths with /. External links may use https://, mailto:, or tel:.", required: true }
           ] },
-          { type: "string", name: "status", label: "Review note / status message" },
+          { type: "string", name: "status", label: "Optional page note (not shown publicly)" },
           { type: "string", name: "seoTitle", label: "SEO title" },
           { type: "string", name: "seoDescription", label: "SEO description", ui: { component: "textarea" } },
           { type: "string", name: "reviewStatus", label: "Review status", options: ["Draft", "In Review", "Approved", "Published", "Archived"] },

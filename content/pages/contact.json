@@ -1,1 +1,26 @@
-{"title":"Contact Sherpur Red Crescent Youth","slug":"contact","language":"en","eyebrow":"CONTACT","intro":"The published footer lists email, telephone, and Facebook contact channels. Confirm they remain active and authorized before launch.","body":"Verified links are managed under External Links in TinaCMS and appear publicly only after approval.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "Contact Us",
+  "slug": "contact",
+  "language": "en",
+  "eyebrow": "SHERPUR UPAZILA RCY",
+  "intro": "Contact Sherpur Red Crescent Youth, Bogura.",
+  "records": [
+    {
+      "label": "Email",
+      "detail": "upzrcysherpur@gmail.com",
+      "href": "mailto:upzrcysherpur@gmail.com"
+    },
+    {
+      "label": "Phone",
+      "detail": "+880 1714-502227",
+      "href": "tel:+8801714502227"
+    },
+    {
+      "label": "Facebook",
+      "detail": "facebook.com/upzrcysherpur",
+      "href": "https://www.facebook.com/upzrcysherpur"
+    }
+  ],
+  "reviewStatus": "Published",
+  "approved": true
+}

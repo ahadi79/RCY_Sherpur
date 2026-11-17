@@ -1,1 +1,29 @@
-{"title":"আমাদের দল","slug":"team","language":"bn","eyebrow":"আমাদের দল","intro":"এই বিভাগে বর্তমান কমিটি, ঐতিহাসিক নেতৃত্ব, সিনিয়র স্বেচ্ছাসেবক ও সম্মতিনির্ভর প্রোফাইল আলাদা রাখা হয়েছে।","body":"বর্তমান দায়িত্ব ও ঐতিহাসিক সেবা আলাদা রাখুন। যাচাই ও সম্মতি ছাড়া ব্যক্তিগত প্রোফাইল প্রকাশ করবেন না।","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "আমাদের দল",
+  "slug": "team",
+  "language": "bn",
+  "eyebrow": "শেরপুর উপজেলা আরসিওয়াই",
+  "intro": "শেরপুর উপজেলা যুব রেড ক্রিসেন্টের প্রকাশিত দলীয় তথ্য ও প্রোফাইল।",
+  "body": "",
+  "sections": [],
+  "reviewStatus": "Published",
+  "approved": true,
+  "links": [
+    {
+      "label": "যুব নির্বাহী কমিটি",
+      "href": "/team/committee"
+    },
+    {
+      "label": "যুব নেতৃবৃন্দের সম্মাননা তালিকা",
+      "href": "/team/leadership-history"
+    },
+    {
+      "label": "সিনিয়র আরসিওয়াই",
+      "href": "/team/senior-rcys"
+    },
+    {
+      "label": "স্বেচ্ছাসেবক প্রোফাইল",
+      "href": "/team/profiles"
+    }
+  ]
+}

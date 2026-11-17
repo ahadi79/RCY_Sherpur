@@ -1,1 +1,68 @@
-{"title":"Youth Executive Committee","slug":"team/committee","language":"en","eyebrow":"OUR TEAM","intro":"The published committee page lists leadership and department role headings. Current role holders remain unverified.","body":"Use Committee role assignments and Departments in TinaCMS. A current roster appears publicly only after the assignments and release status are approved.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "Upazila Youth Executive Committee",
+  "slug": "team/committee",
+  "language": "en",
+  "eyebrow": "SHERPUR RED CRESCENT YOUTH",
+  "intro": "Upazila Youth Executive Committee",
+  "sections": [
+    {
+      "body": "Youth Leader"
+    },
+    {
+      "body": "Deputy Youth Leader 1"
+    },
+    {
+      "body": "Deputy Youth Leader 2"
+    },
+    {
+      "body": "De partment of Administration, Organizing & Recruitment"
+    },
+    {
+      "body": "Department Leader"
+    },
+    {
+      "body": "Deputy Department Leader"
+    },
+    {
+      "body": "Department of ICT, Media & Communication"
+    },
+    {
+      "body": "Department Leader"
+    },
+    {
+      "body": "Deputy Department Leader"
+    },
+    {
+      "body": "Department of Training & Co-Curriculum"
+    },
+    {
+      "body": "Department Leader"
+    },
+    {
+      "body": "Deputy Department Leader"
+    },
+    {
+      "body": "Department of Health Services"
+    },
+    {
+      "body": "Department Leader"
+    },
+    {
+      "body": "Deputy Department Leader"
+    },
+    {
+      "body": "Department of Disaster & Humanitarian Response"
+    },
+    {
+      "body": "Department Leader"
+    },
+    {
+      "body": "Department of Resources Mobilization"
+    },
+    {
+      "body": "Department Leader"
+    }
+  ],
+  "reviewStatus": "Published",
+  "approved": true
+}

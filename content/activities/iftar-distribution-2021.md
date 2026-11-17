@@ -1,11 +1,11 @@
 ---
-title: "Iftar distribution 2021"
+title: "Iftar Distribution 2021"
 slug: "iftar-distribution-2021"
 year: "2021"
 category: "Community activity"
-summary: "Source title: ইফতার বিতরণ কার্যক্রম ২০২১. The published page identifies the year but not a verified date."
-reviewStatus: "In Review"
-approved: false
+summary: "ইফতার বিতরণ কার্যক্রম ২০২১ · 2021"
+reviewStatus: "Published"
+approved: true
 ---
 
-Migration record from the published website.
+ইফতার বিতরণ কার্যক্রম ২০২১ · 2021

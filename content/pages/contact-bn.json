@@ -1,1 +1,26 @@
-{"title":"যোগাযোগ","slug":"contact","language":"bn","eyebrow":"যোগাযোগ","intro":"প্রকাশিত ফুটারে ইমেইল, ফোন ও ফেসবুক যোগাযোগের মাধ্যম ছিল। প্রকাশের আগে এগুলো সক্রিয় ও অনুমোদিত কি না নিশ্চিত করুন।","body":"TinaCMS-এর External Links বিভাগে যাচাইকৃত লিংক পরিচালনা করুন; অনুমোদন ছাড়া প্রকাশ হবে না।","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "যোগাযোগ",
+  "slug": "contact",
+  "language": "bn",
+  "eyebrow": "যোগাযোগ",
+  "intro": "শেরপুর যুব রেড ক্রিসেন্ট, বগুড়ার সাথে যোগাযোগ করুন।",
+  "body": "",
+  "sections": [],
+  "reviewStatus": "Published",
+  "approved": true,
+  "records": [],
+  "links": [
+    {
+      "label": "ইমেইল · upzrcysherpur@gmail.com",
+      "href": "mailto:upzrcysherpur@gmail.com"
+    },
+    {
+      "label": "ফোন · +880 1714-502227",
+      "href": "tel:+8801714502227"
+    },
+    {
+      "label": "Facebook · upzrcysherpur",
+      "href": "https://www.facebook.com/upzrcysherpur"
+    }
+  ]
+}

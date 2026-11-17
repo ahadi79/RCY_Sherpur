@@ -1,1 +1,10 @@
-{"title":"About Sherpur RCY","slug":"about","language":"en","eyebrow":"ABOUT SHERPUR RCY","intro":"Sherpur Red Crescent Youth is described in the supplied archive as a local youth volunteer team under Bangladesh Red Crescent Society, Bogura Branch.","body":"Historical wording and dates need confirmation. The old About page included conflicting international statistics, which are intentionally omitted.","sections":[],"reviewStatus":"In Review","approved":false}
+{
+  "title": "About",
+  "slug": "about",
+  "language": "en",
+  "eyebrow": "SHERPUR RED CRESCENT YOUTH",
+  "intro": "Internationally Red Cross Red Crescent is working since 1863 till now serving Humanity & helping others. The International Federation of Red Cross & Red Crescent Societies have more than 190+ national societies accross the globe. Bangladesh Red Crescent Society is the National Society of Bangladesh which has 68 Units. Red Crescent Youth, Sherpur Upazila is a Upazila RCY team under Bangladesh Red Crescent Society, Bogura Unit. The Sherpur Upazila RCY team has been operational since 2017 but it's become official in 2021. Sherpur Upazila is an upazila of Bogura District in Bangladesh. The International Red Cross and Red Crescent Movement is a global humanitarian network of 80 million people that helps those facing disaster, conflict and health and social problems. It consists of the International Committee of the Red Cross, the International Federation of Red Cross and Red Crescent Societies and the 192 National Red Cross and Red Crescent Societies.",
+  "sections": [],
+  "reviewStatus": "Published",
+  "approved": true
+}

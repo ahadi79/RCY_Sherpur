@@ -1,2 +1,3 @@
 import { ProfileArchivePage } from "@/components/ProfileArchivePage";
-export default function ProfilesPage(){return <ProfileArchivePage/>}
+import { getPublishedPeople } from "@/lib/content";
+export default async function ProfilesPage(){return <ProfileArchivePage language="en" profiles={await getPublishedPeople()}/>}
