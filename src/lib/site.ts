@@ -3,6 +3,6 @@ export function getSiteUrl(): URL {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
     || (process.env.VERCEL_ENV === "preview" && vercelUrl
       ? `https://${vercelUrl}`
-      : "https://rcysherpur.orgs.bd");
+      : "http://localhost:3000");
   return new URL(siteUrl);
 }
